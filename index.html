@@ -1,0 +1,87 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Gestor de Partido</title>
+    <link rel="stylesheet" href="styles.css">
+</head>
+
+<body>
+    <header>
+        <h1>Gestor de partido amistoso</h1>
+        <img src="img/logo.webp" alt="Logo del gestor de partido">
+    </header>
+
+
+    <main>
+        <section aria-labelledby="configuracion-equipos">
+            <h2 id="configuracion-equipos">Configuración de equipos</h2>
+            <form id="formularioEquipos">
+                <div class="campo">
+                    <label for="equipoLocal">Equipo local</label>
+                  <input type="text" id="equipoLocal">
+              </div>
+             <div class="campo">
+                  <label for="equipoVisitante">Equipo visitante</label>
+                 <input type="text" id="equipoVisitante">
+              </div>
+              <button type="submit">Guardar nombres</button>
+         </form>
+      </section>
+
+       <section aria-labelledby="marcador">
+         <h2 id="marcador">Marcador</h2>
+
+          <div class="marcador">
+
+                <div class="equipo">
+                    <h3 id="nombreEquipo1">Local</h3>
+                    <p class="puntos" id="puntos1">0</p>
+                   <div class="botones">
+                     <button data-equipo="1" data-puntos="1">+1</button>
+                     <button data-equipo="1" data-puntos="2">+2</button>
+                     <button data-equipo="1" data-puntos="3">+3</button>
+                </div>
+         </div>
+
+            <div class="equipo">
+                <h3 id="nombreEquipo2">Visitante</h3>
+                <p class="puntos" id="puntos2">0</p>
+                <div class="botones">
+                    <button data-equipo="2" data-puntos="1">+1</button>
+                    <button data-equipo="2" data-puntos="2">+2</button>
+                    <button data-equipo="2" data-puntos="3">+3</button>
+                </div>
+            </div>
+
+         </div>
+
+            <button id="reiniciar">Reiniciar marcador</button>
+
+            <p id="mensajePartido" aria-live="polite"></p>
+        </section>
+
+    
+        <section aria-labelledby="jugadores">
+            <h2 id="jugadores">Lista de jugadores</h2>
+                <form id="formJugadores">
+                 <label for="nombreJugador">Nombre del jugador</label>
+                 <input type="text" id="nombreJugador">
+                 <button type="submit">Añadir jugador</button>
+                </form>
+            <p id="mensajes" aria-live="polite"></p>
+            <ul id="listaJugadores"></ul>
+        </section>
+    </main>
+     <div class="img">
+        <img src="img/futbol.gif" alt="Fútbol gif">
+     </div>
+    <footer>
+        <p>Síguenos en @CataluñaSPORTS para ver las transmisiones en vivo</p>
+    </footer>
+    <script src="script.js"></script>
+</body>
+</html>
+
+

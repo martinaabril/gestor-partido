@@ -1,0 +1,233 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+}
+
+body {
+    background-color: #000000;
+    color: #ffffff;
+    line-height: 1.5;
+}
+
+header {
+    background-color: #303030;
+    color: white;
+    text-align: center;
+    padding: 20px 10px;
+    box-shadow: 0 2px 5px rgba(0,0,0,0.1);
+}
+
+header h1 {
+    font-size: 1.8rem;
+}
+
+header div img {
+  width: 80px; 
+  height: auto;
+}
+
+header {
+  display: flex;
+  flex-direction: row-reverse; 
+  justify-content: flex-end;
+  align-items: center;
+  gap: 15px;
+}
+
+main {
+    max-width: 900px;
+    margin: 20px auto;
+    padding: 0 15px;
+}
+
+section {
+    background-color: rgb(48, 48, 48);
+    padding: 20px;
+    border-radius: 12px;
+    margin-bottom: 20px;
+    box-shadow: 0 2px 8px rgba(0,0,0,0.05);
+}
+
+form {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 10px;
+}
+
+.campo {
+    flex: 1 1 200px;
+    display: flex;
+    flex-direction: column;
+    background-color: rgb(48, 48, 48);
+}
+
+label {
+    margin-bottom: 5px;
+    font-weight: 600;
+}
+
+input[type="text"] {
+    background-color: #303030;
+    padding: 8px 10px;
+    border: 2px solid #0f62fe;  
+    border-radius: 15px;
+    transition: all 0.2s;
+}
+
+input[type="text"]:focus {
+    border-color: #0f62fe;
+    outline: none;
+}
+
+button {
+    cursor: pointer;
+    padding: 8px 15px;
+    border: none;
+    border-radius: 15px;
+    font-weight: 600;
+    transition: all 0.2s;
+}
+
+button:hover {
+    opacity: 0.9;
+}
+
+button[type="submit"] {
+    background-color: #0f62fe;
+    color: white;
+}
+
+button[data-equipo] {
+    background-color: #0f62fe;
+    color: rgb(255, 255, 255);
+    box-shadow: 0px 0px 0px; 
+
+}
+
+button#reiniciar {
+    background-color: #ff4d4f;
+    color: white;
+    margin-top: 15px;
+}
+
+.marcador {
+    display: flex;
+    justify-content: space-around;
+    margin: 15px 0;
+}
+
+.equipo {
+    text-align: center;
+    flex: 1;
+}
+
+.equipo h3 {
+    font-size: 1.3rem;
+    margin-bottom: 5px;
+}
+
+.puntos {
+    font-size: 2.5rem;
+    font-weight: bold;
+    margin-bottom: 10px;
+    color: #0f62fe;
+}
+
+.botones {
+    display: flex;
+    gap: 5px;
+    justify-content: center;
+}
+
+ul#listaJugadores {
+    list-style: none;
+    margin-top: 10px;
+}
+
+ul#listaJugadores li {
+    display: flex;
+    justify-content: space-between;
+    padding: 8px 10px;
+    border-bottom: 1px solid #eee;
+    border-radius: 6px;
+    margin-bottom: 5px;
+    background-color: #f9f9f9;
+    color: #000000;
+}
+
+ul#listaJugadores li button {
+    background-color: #ff4d4f;
+    padding: 4px 8px;
+    font-size: 0.9rem;
+}
+
+#mensajes p, #mensajePartido {
+    margin-top: 10px;
+}
+
+.ok {
+    color: green;
+}
+
+.error {
+    color: red;
+}
+
+.input-error {
+    border-color: #ff4d4f;
+}
+
+.input-ok {
+    border-color: #00b42a;
+}
+
+.img {
+    text-align: center;
+    margin-bottom: 20px;
+}
+
+.img img {
+    max-width: 300px;
+    width: 100%;
+    border-radius: 12px;
+}
+
+footer {
+    text-align: center;
+    padding: 15px 10px;
+    background-color: #0f62fe;
+    color: white;
+    font-size: 0.9rem;
+    margin-top: 20px;
+}
+
+@media (max-width: 600px) {
+    .marcador {
+        flex-direction: column;
+        gap: 15px;
+    }
+    form {
+        flex-direction: column;
+    }
+}
+
+
+.input-error {
+    border: 2px solid red;
+}
+
+.input-ok {
+    border: 2px solid green;
+}
+
+#mensajes.error {
+    color: red;
+}
+
+#mensajes.ok {
+    color: green;
+}
+
+
